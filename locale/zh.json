@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "长会话性能优化",
+    "description": "让长会话、多步骤的聊天记录保持顺滑：离屏的聊天行交给浏览器跳过布局与绘制（CSS content-visibility: auto），行仍在 DOM 里，不改聊天数据，启用并重启后生效。打开开发者工具后，可用 window.dshChatPerf.disable() 关闭（会记住），或加 dsh-chat-perf-off 类临时停用。"
+  }
+}

@@ -1,0 +1,4 @@
+- insert:
+    - id: chat-perf
+      name: dsh-chat-perf
+      config: {}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Long-chat performance",
+    "description": "Keeps long, multi-step chats responsive: offscreen chat rows skip layout and paint via CSS content-visibility: auto while staying in the DOM. Conversation data is unchanged; works after enabling and restarting. In DevTools, turn it off with window.dshChatPerf.disable() (remembered), or temporarily with the dsh-chat-perf-off class."
+  }
+}
